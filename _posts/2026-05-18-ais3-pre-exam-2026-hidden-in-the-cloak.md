@@ -9,8 +9,6 @@ source_url: "https://hackmd.io/QVovVl69QCy9wGM0t70R7Q"
 source_tag: "AIS3_Pre_exam 2026"
 ---
 
-> 原始筆記：[HackMD](https://hackmd.io/QVovVl69QCy9wGM0t70R7Q) · 比賽：AIS3 Pre-exam 2026
-
 {% raw %}
 > Category: Reverse
 

@@ -60,7 +60,7 @@ Blog 依照 `categories` 精確名稱分類；文章可以同時出現在 Revers
 
 ## HackMD CTF 筆記
 
-已匯入 HackMD 的 `is1abCTF2025-writeup`（13 篇）及 `AIS3_Pre_exam 2026`（12 篇），共 25 篇。文章保留原文與程式碼，每篇均附 HackMD 來源連結；原有 81 張圖片保存於 `assets/img/writeups/`。
+已匯入 HackMD 的 `is1abCTF2025-writeup`（13 篇）及 `AIS3_Pre_exam 2026`（12 篇），共 25 篇。文章保留原文與程式碼；原有 81 張圖片保存於 `assets/img/writeups/`。
 
 Blog 提供兩場比賽的標籤入口。文章日期沿用匯入時 HackMD 列表顯示的日期，不代表已確認的首次發表時間。原始標籤另記錄於文章的 `source_tag`，網站標籤則使用 `is1ab-ctf-2025` 與 `ais3-pre-exam-2026`。
 
@@ -68,7 +68,7 @@ Blog 提供兩場比賽的標籤入口。文章日期沿用匯入時 HackMD 列�
 
 ## HackMD T5Camp 筆記
 
-已匯入「T5Camp 2026 惡意程式分析」，歸入 Malware Analysis。文章保留原文與 HackMD 來源，62 張分析截圖保存於 `assets/img/t5camp-2026/`；日期沿用 HackMD 閱讀頁顯示的最後編輯日期（2025-11-30）。原文末尾只有 `malwa2 分析` 標題，未另行補寫內容。
+已匯入「T5Camp 2026 惡意程式分析」，歸入 Malware Analysis。文章保留原文，62 張分析截圖保存於 `assets/img/t5camp-2026/`；日期沿用 HackMD 閱讀頁顯示的最後編輯日期（2025-11-30）。原文末尾只有 `malwa2 分析` 標題，未另行補寫內容。
 
 ## Notion T5Camp 2027 筆記
 
@@ -87,6 +87,8 @@ Blog 提供兩場比賽的標籤入口。文章日期沿用匯入時 HackMD 列�
 未提供的個人資訊以原始碼註解記錄，不會在公開頁面顯示「待補」欄位。專案列表目前只有 GitHub 入口，沒有加入未確認的成果。
 
 ## 維護與樣式
+
+公開文章不顯示「原始筆記」平台來源區塊；匯入工具亦不產生此區塊。
 
 - `_config.yml`：網站名稱、網址、語言、時區、SEO 與主題設定。
 - `assets/css/jekyll-theme-chirpy.scss`：Chirpy 官方樣式入口；`_sass/custom.scss`：首頁、主題索引與青色點綴。

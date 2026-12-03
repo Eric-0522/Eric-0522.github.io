@@ -9,8 +9,6 @@ source_url: "https://hackmd.io/lP8A-Qi9SWCN2H4XMb3HGw"
 source_tag: "is1abCTF2025-writeup"
 ---
 
-> 原始筆記：[HackMD](https://hackmd.io/lP8A-Qi9SWCN2H4XMb3HGw) · 比賽：is1abCTF 2025
-
 {% raw %}
 ## 1.思考、嘗試過程
 - 這題根據題目的敘述，可以知道密文經過6種不同的加密或編碼。

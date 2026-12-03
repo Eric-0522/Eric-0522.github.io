@@ -9,8 +9,6 @@ source_url: "https://hackmd.io/SQg-MV7gSMSFSQruSvu1CQ"
 source_tag: "AIS3_Pre_exam 2026"
 ---
 
-> 原始筆記：[HackMD](https://hackmd.io/SQg-MV7gSMSFSQruSvu1CQ) · 比賽：AIS3 Pre-exam 2026
-
 {% raw %}
 > Category: Pwn  
 > Files: `chall`, `docker-compose.yml`, `Dockerfile`, `xinetd`  

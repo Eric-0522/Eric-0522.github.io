@@ -9,8 +9,6 @@ source_url: "https://hackmd.io/PENLfwCNRuOFE_GJiuZbrQ"
 source_tag: "AIS3_Pre_exam 2026"
 ---
 
-> 原始筆記：[HackMD](https://hackmd.io/PENLfwCNRuOFE_GJiuZbrQ) · 比賽：AIS3 Pre-exam 2026
-
 {% raw %}
 > Category: Reverse  
 > Files: `dg-server`, `scripts/dg-verify.py`

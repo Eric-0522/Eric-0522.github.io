@@ -9,8 +9,6 @@ source_url: "https://hackmd.io/XSi2SjfDSDeDGfcGZt8hSw"
 source_tag: "is1abCTF2025-writeup"
 ---
 
-> 原始筆記：[HackMD](https://hackmd.io/XSi2SjfDSDeDGfcGZt8hSw) · 比賽：is1abCTF 2025
-
 {% raw %}
 ## 1.思考、嘗試過程
 

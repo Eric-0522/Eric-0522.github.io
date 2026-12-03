@@ -9,8 +9,6 @@ source_url: "https://hackmd.io/B2lNy5q1TJCjlZDDsC4mTA"
 source_tag: "is1abCTF2025-writeup"
 ---
 
-> 原始筆記：[HackMD](https://hackmd.io/B2lNy5q1TJCjlZDDsC4mTA) · 比賽：is1abCTF 2025
-
 {% raw %}
 ## 1.思考、嘗試過程
 - 這題根據題目描述，知道要從 discord 中找 flag。

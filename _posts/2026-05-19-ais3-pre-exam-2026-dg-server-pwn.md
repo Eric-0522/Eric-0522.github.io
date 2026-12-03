@@ -9,8 +9,6 @@ source_url: "https://hackmd.io/zJ6pPbYYTp6Fh7Xos4xqmA"
 source_tag: "AIS3_Pre_exam 2026"
 ---
 
-> 原始筆記：[HackMD](https://hackmd.io/zJ6pPbYYTp6Fh7Xos4xqmA) · 比賽：AIS3 Pre-exam 2026
-
 {% raw %}
 > Category: Pwn  
 > Files: `dg-server`, `scripts/dg-verify.py`  
