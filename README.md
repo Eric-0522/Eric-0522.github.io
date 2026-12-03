@@ -70,6 +70,10 @@ Blog 提供兩場比賽的標籤入口。文章日期沿用匯入時 HackMD 列�
 
 已匯入「T5Camp 2026 惡意程式分析」，歸入 Malware Analysis。文章保留原文與 HackMD 來源，62 張分析截圖保存於 `assets/img/t5camp-2026/`；日期沿用 HackMD 閱讀頁顯示的最後編輯日期（2025-11-30）。原文末尾只有 `malwa2 分析` 標題，未另行補寫內容。
 
+## Notion T5Camp 2027 筆記
+
+已匯入「T5Camp 2027 惡意程式分析」，歸入 Malware Analysis。文章保留 Notion 匯出的原文、表格、程式碼與來源連結，138 張圖片保存於 `assets/img/t5camp-2027/`；文章日期沿用 Notion 顯示的最後編輯時間（2026-11-17 13:17，Asia/Taipei）。
+
 ## 個人資料補充清單
 
 - [ ] 確認公開顯示名稱；目前使用 Eric 與已知 GitHub 帳號。
